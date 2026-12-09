@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goierri Xake · app del club</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #262421;
+    --panel: #1e1c1a;
+    --line: #a5d46a;
+    --text: #e8e6e3;
+    --muted: #9e9c99;
+    --green: #a5d46a;
+    --green-dark: #44502f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 24px 18px 40px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+  header img { width: 64px; height: 64px; }
+  h1 { margin: 0; font-size: 30px; letter-spacing: .3px; }
+  h1 .g { color: #fff; }
+  h1 .x { color: var(--green); }
+  .sub { color: var(--muted); font-size: 14px; margin: 2px 0 22px 78px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .btn {
+    display: block;
+    text-align: center;
+    background: var(--green);
+    color: #1b2410;
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 15px 18px;
+    border-radius: 10px;
+    margin: 6px 0 10px;
+  }
+  .btn:active { background: #8fbd57; }
+  .meta { color: var(--muted); font-size: 13px; text-align: center; }
+  .qr { text-align: center; }
+  .qr img { width: 200px; height: 200px; background: #fff; padding: 10px; border-radius: 10px; }
+  h2 { font-size: 17px; color: var(--green); margin: 0 0 10px; letter-spacing: .5px; text-transform: uppercase; }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  code { background: #2f2c29; padding: 1px 5px; border-radius: 4px; font-size: 12px; word-break: break-all; }
+  .warn { color: #f0c674; }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--muted); }
+  .small { font-size: 13px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 12px; border-top: 1px solid #35322e; padding-top: 14px; }
+  a { color: var(--green); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="logo.png" alt="Escudo del club Goierri Xake">
+    <h1><span class="g">Goierri</span> <span class="x">Xake</span></h1>
+  </header>
+  <p class="sub">Ajedrez para el club · motor Caligula</p>
+
+  <div class="card">
+    <h2>Descargar para Android</h2>
+    <a class="btn" href="GoierriXake.apk" download>Descargar la app (3,5 MB)</a>
+    <p class="meta">Versión 9.0 · 9 de diciembre de 2026 · Android 5.0 o superior</p>
+  </div>
+
+  <div class="card qr">
+    <h2>O escanea el QR</h2>
+    <img src="qr.png" alt="Código QR de esta página">
+    <p class="meta">Abre la cámara del móvil y apunta al código.</p>
+  </div>
+
+  <div class="card">
+    <h2>Cómo instalarla</h2>
+    <ol>
+      <li>Pulsa <b>Descargar la app</b>. El móvil dirá que el archivo puede ser peligroso: es normal, no viene de Play Store. Elige <b>Descargar de todos modos</b>.</li>
+      <li>Abre el archivo descargado (barra de notificaciones o carpeta <i>Descargas</i>).</li>
+      <li>Si pide permiso, entra en <b>Ajustes → Permitir desde esta fuente</b> y vuelve atrás.</li>
+      <li>Si Play Protect avisa de que no puede analizarla, elige <b>Instalar de todos modos</b>. Después, <b>Abrir</b>.</li>
+    </ol>
+    <p class="small warn">Ese aviso sale porque la app no está en Google Play. El motor y la red van dentro de la propia app: no necesita internet ni nada más.</p>
+  </div>
+
+  <div class="card">
+    <h2>Qué lleva dentro</h2>
+    <ul class="small" style="margin:0;padding-left:20px">
+      <li>Motor <b>Caligula 9.0 Cerebrum</b>, de Pedro Castro y Andrés Valverde.</li>
+      <li>Tablero con arrastre, relojes, niveles de fuerza y bots de los compañeros.</li>
+      <li>Libro de aperturas, lista de jugadas y razonamiento del motor.</li>
+      <li>Funciona sin conexión.</li>
+    </ul>
+  </div>
+
+  <details>
+    <summary>Verificación del archivo</summary>
+    <p class="small">Tamaño: 3.629.270 bytes<br>
+    SHA-256: <code>BFB9CF3411131528DB08D62F3925B64D39AB077A51744DF7F4FC5930287CAF2E</code></p>
+  </details>
+
+  <footer>
+    <p><b>Créditos.</b> Motor Caligula © Pedro Castro y Andrés Valverde.
+    Piezas: Mérida (Armando H. Marroquín), Cburnett (Colin M. L. Burnett),
+    Alpha, Staunty, Leipzig y clásicas del sistema, vía <a href="https://lichess.org">Lichess</a>;
+    sus licencias se mantienen (GPL / CC BY-SA) y los SVG originales están disponibles en el
+    repositorio de Lichess. Libro de aperturas: propio.</p>
+    <p>App hecha para el club Goierri Xake (Urretxu · Zumarraga). Cualquier duda, pregunta a Pedro.</p>
+  </footer>
+
+</div>
+</body>
+</html>
